@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Анти-прокрастинатор</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+
+<body>
+  <main class="app">
+    <header class="app__head">
+      <h1 class="app__title">Анти-прокрастинатор</h1>
+      <p class="app__subtitle">Маленький шаг вместо большого залипания</p>
+    </header>
+
+    <section class="card" aria-live="polite">
+      <p class="card__prompt" id="prompt">Готов? Нажми «Дай задание».</p>
+      <p class="card__task" id="task">Начнём?</p>
+      <span class="card__chip" id="minutes" hidden></span>
+    </section>
+
+    <!-- Начало: показать задание -->
+    <div class="buttons" id="startButtons">
+      <button class="button" id="giveTask" type="button">Дай задание</button>
+    </div>
+
+    <!-- Задание выполнено? -->
+    <div class="buttons" id="doneButtons" hidden>
+      <button class="button" id="didIt" type="button">Выполнил</button>
+      <button class="button button--ghost" id="skipIt" type="button">Пропущу</button>
+    </div>
+
+    <!-- Выполнить ещё? -->
+    <div class="buttons" id="againButtons" hidden>
+      <button class="button" id="again" type="button">Ещё задание</button>
+      <button class="button button--ghost" id="finish" type="button">Закончить</button>
+    </div>
+
+    <p class="counter">Выполнено: <span id="count">0</span></p>
+
+    <footer class="app__foot">
+      <small>Учебный проект курса «Основы алгоритмизации»</small>
+    </footer>
+  </main>
+
+  <script src="./script.js"></script>
+</body>
+
+</html>
